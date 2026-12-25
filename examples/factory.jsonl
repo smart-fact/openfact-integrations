@@ -1,0 +1,15 @@
+{"seq":1,"utc":"2026-12-25T00:12:20.123Z","job":"JOB-14284","type":"dock.selected","packet":"D1 2 01020306","hold":false,"stage":0,"status":"IN PROGRESS","summary":"Selected 14284"}
+{"seq":2,"utc":"2026-12-25T00:12:20.124Z","job":"JOB-14284","type":"scale.reading","box":"014","box_job":"JOB-14284","gross_g":1760,"tare_g":640,"net_g":1120,"parts":14,"stage":0,"status":"IN PROGRESS","summary":"Tote 014 · 1120 g · 14 parts"}
+{"seq":3,"utc":"2026-12-25T00:12:22.438Z","job":"JOB-14283","type":"dock.selected","packet":"D1 1 01020305","hold":true,"stage":0,"status":"HOLD","summary":"Selected 14283 · held"}
+{"seq":4,"utc":"2026-12-25T00:12:22.456Z","job":"JOB-14283","type":"station.rejected","station":"Cutting","reason":"Job on hold","stage":0,"status":"HOLD","summary":"Cutting declined · Job on hold"}
+{"seq":5,"utc":"2026-12-25T00:12:24.863Z","job":"JOB-14284","type":"dock.selected","packet":"D1 2 01020306","hold":false,"stage":0,"status":"IN PROGRESS","summary":"Selected 14284"}
+{"seq":6,"utc":"2026-12-25T00:12:24.869Z","job":"JOB-14284","type":"station.arrival","station":"Cutting","stage":1,"status":"IN PROGRESS","summary":"Cutting recorded"}
+{"seq":7,"utc":"2026-12-25T00:12:25.698Z","job":"JOB-14284","type":"station.rejected","station":"Packing","reason":"Record Assembly first","stage":1,"status":"IN PROGRESS","summary":"Packing declined · Record Assembly first"}
+{"seq":8,"utc":"2026-12-25T00:12:28.098Z","job":"JOB-14284","type":"station.arrival","station":"Assembly","stage":2,"status":"IN PROGRESS","summary":"Assembly recorded"}
+{"seq":9,"utc":"2026-12-25T00:12:28.929Z","job":"JOB-14284","type":"station.arrival","station":"Packing","stage":3,"status":"SHORT","summary":"Packing recorded"}
+{"seq":10,"utc":"2026-12-25T00:12:31.387Z","job":"JOB-14284","type":"scale.reading","box":"014","box_job":"JOB-14284","gross_g":1840,"tare_g":640,"net_g":1200,"parts":15,"stage":3,"status":"SHORT","summary":"Tote 014 · 1200 g · 15 parts"}
+{"seq":11,"utc":"2026-12-25T00:12:32.082Z","job":"JOB-14284","type":"scale.reading","box":"014","box_job":"JOB-14284","gross_g":1920,"tare_g":640,"net_g":1280,"parts":16,"stage":3,"status":"REVIEW","summary":"Tote 014 · 1280 g · 16 parts"}
+{"seq":12,"utc":"2026-12-25T00:12:33.682Z","job":"JOB-14284","type":"scale.reading","box":"014","box_job":"JOB-14284","gross_g":1944,"tare_g":640,"net_g":1304,"parts":null,"stage":3,"status":"CHECK WEIGHT","summary":"Tote 014 · 1304 g · check weight"}
+{"seq":13,"utc":"2026-12-25T00:12:35.282Z","job":"JOB-14284","type":"scale.reading","box":"014","box_job":"JOB-14284","gross_g":1920,"tare_g":640,"net_g":1280,"parts":16,"stage":3,"status":"REVIEW","summary":"Tote 014 · 1280 g · 16 parts"}
+{"seq":14,"utc":"2026-12-25T00:12:35.286Z","job":"JOB-14284","type":"scale.reading","box":"015","box_job":"JOB-14285","gross_g":1390,"tare_g":590,"net_g":800,"parts":10,"stage":3,"status":"WRONG TOTE","summary":"Tote 015 · 800 g · 10 parts"}
+{"seq":15,"utc":"2026-12-25T00:12:36.874Z","job":"JOB-14284","type":"scale.reading","box":"014","box_job":"JOB-14284","gross_g":1920,"tare_g":640,"net_g":1280,"parts":16,"stage":3,"status":"REVIEW","summary":"Tote 014 · 1280 g · 16 parts"}
